@@ -1,49 +1,34 @@
 # Boyan Nikolov
 
-**Entry-level IT candidate | IT Support | Junior System Administration | Infrastructure Operations**
+**Service Desk Analyst | Cybersecurity student | AI automation, infrastructure and security**
 
-I am a block-scheduled part-time B.Sc. student in **Cybersecurity of Communication Technologies** in Sofia, Bulgaria. I am building practical skills in Windows support, Linux administration, networking, virtualization, system security, troubleshooting, and technical documentation through hands-on laboratory projects.
+I work in IT support and study Cybersecurity of Communication Technologies in Sofia, Bulgaria. I am building practical skills through small hands-on projects focused on automation, Linux, networking, security and technical operations.
 
-I am seeking entry-level opportunities in **IT support, NOC, infrastructure operations, system monitoring, and junior system administration**. I am available for full-time and shift-based roles, while my university attendance follows published study blocks that can be planned in advance.
+## Projects
 
-## Hands-on Projects
-
-### [Linux Server Hardening Lab](https://github.com/boyan-nk/linux-server-hardening-lab)
-
-Ubuntu Server hardening practice using OpenSSH, UFW, and Fail2Ban, including verified remote SSH access, firewall rules, package and service management, and an active `sshd` jail.
-
-### [Cybersecurity Home Lab](https://github.com/boyan-nk/cybersecurity-home-lab)
-
-Isolated VirtualBox environment with Kali Linux and Ubuntu Server, manual static IP configuration, connectivity testing, and ICMP packet capture and inspection with Wireshark.
+### [AidFlow AI](https://github.com/boyan-nk/AidFlow-AI)
+No-code AI workflow that turns charity help requests into structured volunteer actions using Google Forms, Google Sheets, Make and AI.
 
 ### [CinemaReady](https://github.com/boyan-nk/CinemaReady)
+Excel-based cinema operations prototype for screening readiness, equipment checks, incident tracking and basic troubleshooting logic.
 
-Excel-based cinema operations and IT support prototype for screening readiness checks, simulated equipment and network status, formula-based diagnosis, incident tracking, and technical documentation.
+### [Linux Server Hardening Lab](https://github.com/boyan-nk/linux-server-hardening-lab)
+Ubuntu Server lab with SSH, UFW and Fail2Ban.
+
+### [Cybersecurity Home Lab](https://github.com/boyan-nk/cybersecurity-home-lab)
+VirtualBox lab with Kali Linux, Ubuntu Server, static IP configuration and Wireshark packet analysis.
 
 ### [FPGA Security Watchdog Simulation](https://github.com/boyan-nk/FPGA-Security-Watchdog)
+Digital-logic security concept built in Logisim Evolution using a counter, comparator and threshold alert.
 
-Digital-logic anomaly-alert simulation in Logisim Evolution using an 8-bit counter, comparator, threshold logic, and LED output.
+## Current focus
 
-## Technical Toolkit
-
-- **Systems:** Windows installation from bootable USB, OS setup, drivers and software, Ubuntu Server, Kali Linux, basic BIOS/UEFI navigation
-- **Networking:** TCP/IP, static IP configuration, ICMP/ping, DNS/DHCP/VLAN fundamentals, Wireshark
-- **Administration & Security:** OpenSSH, UFW, Fail2Ban, Linux package and service management
-- **Virtualization & Tools:** VirtualBox, Git, GitHub, Logisim Evolution
-- **Operations & Documentation:** Microsoft Excel, incident tracking, troubleshooting notes, technical project documentation
-
-## Working Approach
-
-I investigate unfamiliar issues by identifying symptoms, isolating likely causes, consulting reliable technical documentation, testing changes carefully, and documenting the result.
-
-## Education and Languages
-
-- **B.Sc. student:** Cybersecurity of Communication Technologies
-- **Study format:** Block-scheduled part-time programme
-- **English:** B2
-- **Location:** Sofia, Bulgaria
+- AI and workflow automation
+- IT support and infrastructure
+- Linux and networking
+- Cybersecurity
 
 ## Contact
 
-- **Email:** [bnikolov@protonmail.com](mailto:bnikolov@protonmail.com)
-- **GitHub:** [github.com/boyan-nk](https://github.com/boyan-nk)
+- [LinkedIn](https://www.linkedin.com/in/boyan-nikolov/)
+- [Email](mailto:bnikolov@protonmail.com)
